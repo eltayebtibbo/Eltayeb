@@ -1,0 +1,45 @@
+
+@font-face{font-family:"links"; src:url("links.ttf");}
+@font-face{font-family:"texts"; src:url("texts.ttf");}
+
+html{scroll-behavior:smooth;}
+body{margin:0px; direction:rtl;}
+div{width:100%;}
+nav{font-family:"texts"; font-size:14pt; background-image:linear-gradient(to top,rgba(200,150,0,1),rgba(200,150,0,0.3)); width:100%; color:#f60; padding:2% 0%; box-shadow:0px 3px 5px rgba(0,0,0,0.5);}
+a{text-decoration:none; font-family:"links"; padding:1%; color:white;}
+div{width:100%; height:auto; margin-top:2%; background-color:#eee; font-family:"texts"; color:#333; text-align:center;}
+
+nav a{font-size:10pt;}
+
+#back{background-color:#f60; transition:font-size 0.5s; padding:2%; margin:5%; box-shadow:0px 0px 2px black; border-radius:25px;}
+#back:hover{font-size:14pt;}
+#introduction{margin:0px; overflow:hidden; background-color:#eee; height:auto;}
+#introduction p{position:relative; width:100; margin:2%; text-shadow:0px 0px 5px white;}
+#introduction figure{width:300%; height:50%; float:right; margin:0px; animation:slider infinite 15s;}
+#introduction figure img{width:33%; margin:0px;}
+
+#services{padding:5px 0px 5px 0px;}
+#services ul{list-style-type:none; text-align:center;}
+#services ul li{display:inline; margin:2%; padding:5px; border-radius:5px; font-size:8pt; background-color:#333; color:white;}
+
+#about{padding:2% 0px 2% 0px;}
+#about img{width:50%; transition:width 1s; border-radius:50px;}
+#about img:hover{width:52%;}
+#about p{text-align:right; margin:3%;}
+
+#gallery{padding:2% 0px 2% 0px;}
+#gallery img{width:50%; transition:width 1s; margin:1%; border-radius:25px;}
+#gallery img:hover{width:55%;}
+
+#contact{padding:2% 0px 2% 0px; background-image:linear-gradient(rgba(200,150,0,1),rgba(200,150,0,0.5));}
+#field{width:75%; border:none; background-color:white; color:#333; font-family:"texts"; margin-bottom:2%;}
+#send{width:75%; margin-bottom:5%; color:white; background-color:rgb(0,200,0); font-family:"texts"; padding:5px; border:none;}
+
+@keyframes slider{
+	0%{margin-right:0%;}
+	30%{margin-right:0%;}	
+	35%{margin-right:-100%;}
+	65%{margin-right:-100%;}
+	70%{margin-right:-200%;}
+	100%{margin-right:-200%;}
+}
